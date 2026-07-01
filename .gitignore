@@ -1,0 +1,6 @@
+# Binários compilados
+conta-palavras
+conta-palavras.exe
+
+# Cache Go
+*.test
